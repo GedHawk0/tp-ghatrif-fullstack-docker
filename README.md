@@ -225,22 +225,3 @@ docker-compose up --build
 
 **Ghatrif** - Projet Full Stack Docker
 
-## 📄 Licence
-
-Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
-
-## 🤝 Contribution
-
-1. Fork le projet
-2. Créer une branche feature (`git checkout -b feature/AmazingFeature`)
-3. Commit les changements (`git commit -m 'Add some AmazingFeature'`)
-4. Push vers la branche (`git push origin feature/AmazingFeature`)
-5. Ouvrir une Pull Request
-
-## 📞 Support
-
-Pour toute question ou problème, ouvrir une issue sur GitHub.
-
----
-
-**🎉 Merci d'utiliser cette application Full Stack Docker !**
